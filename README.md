@@ -130,3 +130,7 @@ This project demonstrates how Data Science and Machine Learning techniques can s
 **Project Type:** Individual Data Science Project
 
 **Domain:** Data Science, Machine Learning and Business Intelligence
+
+## Dashboard Preview
+
+![Smart Retail Dashboard](reports/dashboard_screenshot.png)
